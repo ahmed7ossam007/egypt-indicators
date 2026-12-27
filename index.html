@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Egypt in numbers</title>
+<meta name="description" content="Egypt's GDP, population, inflation, unemployment and foreign investment over six decades, from World Bank data." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0e13'/%3E%3Cpath d='M14 44l10-14 8 8 12-20' fill='none' stroke='%235eead4' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">World Bank open data · Egypt</p>
+    <h1>Egypt in numbers</h1>
+    <p class="lede">Six decades of GDP, population, prices and investment, in six charts. Every figure comes from the World Bank's own series; nothing here is estimated or smoothed.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="stats" class="stats" aria-label="Latest values"></section>
+  <section id="charts" class="charts" aria-label="Charts"></section>
+  <p class="loading" id="status">Loading data…</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Source: <a href="https://data.worldbank.org/country/egypt-arab-republic">World Bank Open Data</a>. Latest year available is shown on each card; series end where the World Bank has no figure.</p>
+    <p class="stamp" id="stamp"></p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
