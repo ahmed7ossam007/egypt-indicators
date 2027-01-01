@@ -2,7 +2,7 @@
  "country": "Egypt",
  "source": "World Bank Open Data",
  "source_url": "https://data.worldbank.org/country/egypt-arab-republic",
- "generated": "2026-12-27",
+ "generated": "2027-01-01",
  "series": [
   {
    "code": "NY.GDP.MKTP.CD",
